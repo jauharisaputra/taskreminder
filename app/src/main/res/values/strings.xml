@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TaskReminder</string>
+    <string name="title_dashboard">Dashboard Tugas</string>
+    <string name="splash_tagline">Kelola Tugas &amp; Pengingat Anda Dengan Mudah</string>
+    <string name="dashboard_welcome">Halo, Selamat Datang!</string>
+    <string name="dashboard_subtext">Berikut adalah daftar pengingat tugas Anda hari ini.</string>
+    <string name="summary_pending">Tugas Tertunda</string>
+    <string name="summary_completed">Tugas Selesai</string>
+    <string name="add_task">Tambah Tugas Baru</string>
+    <string name="empty_task_list">Belum ada tugas tersimpan. Klik tombol + untuk menambahkan tugas baru!</string>
+    <string name="priority_high">Tinggi</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_low">Rendah</string>
+</resources>
